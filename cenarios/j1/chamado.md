@@ -8,8 +8,11 @@
 > tabela `chamados.vendas_resumo` fica vazia. Precisamos do resumo do dia.
 
 **Esta resolvido quando:** `chamados.vendas_resumo` tem as linhas boas contadas,
-as defeituosas separadas (contadas a parte) e o faturamento das boas. Nenhuma
-linha ruim pode derrubar o script nem entrar na conta.
+as defeituosas separadas (contadas a parte) e o faturamento das boas. Uma linha só
+é boa quando todos os campos obrigatórios (`id_pedido`, `id_cliente`, `id_produto`,
+`quantidade`, `valor`) vêm preenchidos e o `valor` converte para número: linha com
+qualquer campo obrigatório vazio ou faltando também é defeituosa. Nenhuma linha ruim
+pode derrubar o script nem entrar na conta.
 
 ## Como resolver
 

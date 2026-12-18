@@ -15,11 +15,11 @@ repositório a veria. E a página instável da etapa 4 precisa de **retentativas
 não de um `print` de erro. Aqui a busca vira robusta: token do ambiente, erros tratados,
 logs limpos.
 
-## 🎬 Aulas
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
 
-Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
-
-- [Exceções](https://www.youtube.com/watch?v=oDRxmSYw0Zo&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+- [Python (1.24) - Exceções](https://www.youtube.com/watch?v=oDRxmSYw0Zo)
+<!-- videos:fim -->
 
 ## ✍️ Sua vez
 

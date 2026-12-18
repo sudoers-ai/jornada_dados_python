@@ -1,6 +1,6 @@
 # A carga da madrugada copia os mil pedidos toda noite
 
-**De:** Carla, do time de Plataforma
+**De:** Mariana, da Plataforma de Dados
 
 > A carga que leva os pedidos para `chamados.destino` roda toda madrugada e **grava
 > os mil pedidos de novo**, mesmo os que ja estavam la. Quando ela roda duas vezes no

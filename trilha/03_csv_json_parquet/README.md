@@ -14,13 +14,15 @@ Os parceiros mandam dados em formatos diferentes, e sempre com algumas linhas to
 Um pipeline que confia cegamente no arquivo quebra no primeiro defeito. O certo é **separar**
 as linhas boas das defeituosas e **contar** quantas caíram, para ninguém sumir sem aviso.
 
-## 🎬 Aulas
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
 
-Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
-
-- [Manipulação de arquivos](https://www.youtube.com/watch?v=gC1aINXOHoo&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Pandas: introdução](https://www.youtube.com/watch?v=DMOymoucCLc&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Pandas (parte 2)](https://www.youtube.com/watch?v=K6NO40vcl_k&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+- [Dado não estruturado também tem valor](https://www.youtube.com/shorts/xqwtyWzLCPk) — corte rápido
+- [Python (1.23) - Manipulação de Arquivos](https://www.youtube.com/watch?v=gC1aINXOHoo)
+- [Python (1.26) - Introdução, manipulação e visualização de dados no Pandas](https://www.youtube.com/watch?v=DMOymoucCLc)
+- [Python (1.27) - Introdução, manipulação e visualização de Dados no Pandas - Parte 2](https://www.youtube.com/watch?v=K6NO40vcl_k)
+- [Aula 12 - Formatos de Arquivos (Hudi, Delta, Iceberg)](https://www.youtube.com/watch?v=uqm6x2mjJuA)
+<!-- videos:fim -->
 
 ## ✍️ Sua vez
 

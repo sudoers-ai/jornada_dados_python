@@ -1,6 +1,6 @@
 # O lote ruim chegou a diretoria
 
-**De:** Paulo, da Diretoria de Dados
+**De:** Teresa, diretora de Operações
 
 > Dois lotes de pedidos chegam para publicar: `chamados.lote_bom` e `chamados.lote_ruim`.
 > Um deles veio cheio de pedido invalido (UF que não existe) e, mesmo assim, foi parar no
@@ -24,3 +24,11 @@ taxas, escolha um limite no meio e registre a taxa de cada lote barrado em `cham
 1. Rode: `make rodar f=chamados/s3.py` e veja que o lote ruim foi publicado junto.
 2. Calcule a taxa de invalidos de cada lote e barre o lote inteiro acima do limite.
 3. Confira: `make conferir c=s3`
+
+<!-- videos:inicio -->
+## 💡 Dica de apoio (grátis)
+
+Esta dica é grátis: o material explica o conceito por trás do chamado, não a resposta.
+
+- [Qualidade de Dados  Negócio Define, Você Executa!](https://www.youtube.com/shorts/Hg0D4-jEIWA) — corte rápido
+<!-- videos:fim -->

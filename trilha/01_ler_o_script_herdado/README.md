@@ -15,15 +15,16 @@ Quando ele falha no meio, alguém apaga o resultado e roda de novo. O primeiro p
 arrumar isso é **entender** o que ele faz e reescrevê-lo em funções com tipos, **sem mudar o
 número que ele entrega**. A prova compara o seu `resumo()` com o do script original.
 
-## 🎬 Aulas
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
 
-Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
-
-- [Tipos de dados](https://www.youtube.com/watch?v=AXJEvDkK6EY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Operadores](https://www.youtube.com/watch?v=LVdG3_aZvIk&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Instruções e condicionais](https://www.youtube.com/watch?v=1tKtRBDBU04&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Laços e repetições](https://www.youtube.com/watch?v=ef5vDFjsFkI&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Funções](https://www.youtube.com/watch?v=n_qDriajd1M&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+- [Python  Programar Virou Quase uma Conversa](https://www.youtube.com/shorts/fLYaOSMTjXg) — corte rápido
+- [Python (1.12) - Tipos de dados](https://www.youtube.com/watch?v=AXJEvDkK6EY)
+- [Python (1.13) - Operadores](https://www.youtube.com/watch?v=LVdG3_aZvIk)
+- [Python (1.21) - Instruções e condicionais](https://www.youtube.com/watch?v=1tKtRBDBU04)
+- [Python (1.22) - Laços e repetições](https://www.youtube.com/watch?v=ef5vDFjsFkI)
+- [Python (1.15) - Funções](https://www.youtube.com/watch?v=n_qDriajd1M)
+<!-- videos:fim -->
 
 ## ✍️ Sua vez
 
@@ -44,7 +45,7 @@ make conferir e=1
 Conferindo a etapa 1 - Ler o script herdado (trilha/01_ler_o_script_herdado/README.md)
 
   ✅ pedidos: 1000 (o script herdado da 1000)
-  ✅ faturamento: 215908.6 (o script herdado da 215908.6)
+  ✅ faturamento: 9853248.22 (o script herdado da 9853248.22)
 
 ✅ Etapa 1 conferida. Roteiro seguinte: trilha/02_modulos_e_projeto/README.md
 ```

@@ -1,6 +1,6 @@
 # Tres arquivos por dia viraram tres mil
 
-**De:** Marina, da Engenharia de Dados
+**De:** Diego, da Engenharia de Dados
 
 > A Liga cresceu. O que era um punhado de eventos por dia virou **3 mil** (a tabela
 > `chamados.eventos`), e o script do colega, `chamados/s1.py`, puxa tudo de uma vez

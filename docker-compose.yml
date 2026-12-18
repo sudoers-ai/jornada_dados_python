@@ -4,17 +4,20 @@
 #   postgres   o banco onde o pipeline grava os pedidos da Liga
 #   api        a API da Liga: serve os pedidos paginados, com falhas de proposito
 #   app        Python, pytest e o JupyterLab: onde voce trabalha
+#   liga-dados (re)gera os dados do momento em dados/ (uso unico; o "make subir"
+#              nao o inicia - quem o usa e o "make restaurar-momento")
 #
-# Repositorio AUTOCONTIDO: nao depende de nenhum outro repo no ar, e NADA
-# acessa a internet durante a trilha. A API da Liga e um servico local.
-# As portas so ficam visiveis na sua maquina (127.0.0.1).
+# As imagens vem da FAMILIA 2027.1 (ghcr.io/sudoers-ai/liga-*), as mesmas de
+# todas as disciplinas. A versao fica em liga.versao (FAMILIA e MOMENTO).
+# Repositorio AUTOCONTIDO: nada acessa a internet durante a trilha; a API da
+# Liga e um servico local. As portas so ficam visiveis na sua maquina (127.0.0.1).
 # ==========================================================================
 name: jornada_dados_python
 
 services:
 
   postgres:
-    image: postgres:16
+    image: pgvector/pgvector:pg16
     container_name: jornada_dados_python_postgres
     environment:
       TZ: America/Sao_Paulo
@@ -33,7 +36,7 @@ services:
     networks: [liga_net]
 
   api:
-    image: python:3.12-slim
+    image: ghcr.io/sudoers-ai/liga-base:${FAMILIA:-2027.1}
     container_name: jornada_dados_python_api
     environment:
       TZ: America/Sao_Paulo
@@ -52,13 +55,14 @@ services:
     networks: [liga_net]
 
   app:
-    build: ./ferramentas
-    image: jornada_dados_python/app
+    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA:-2027.1}
     container_name: jornada_dados_python_app
     # roda com o SEU usuario: os arquivos que voce salvar continuam seus
     user: "${UID:-1000}:${GID:-1000}"
     environment:
       TZ: America/Sao_Paulo
+      HOME: /tmp
+      MPLCONFIGDIR: /tmp/matplotlib
       PGHOST: postgres
       PGUSER: sudoers
       PGPASSWORD: password
@@ -72,6 +76,16 @@ services:
     volumes:
       - ./:/app
     working_dir: /app
+    command:
+      - jupyter
+      - lab
+      - --ip=0.0.0.0
+      - --port=8888
+      - --no-browser
+      - --IdentityProvider.token=
+      - --ServerApp.password=
+      - --ServerApp.root_dir=/app
+      - --LabApp.default_url=/lab/tree/trilha
     depends_on:
       postgres:
         condition: service_healthy
@@ -82,6 +96,23 @@ services:
       interval: 5s
       timeout: 5s
       retries: 60
+    networks: [liga_net]
+
+  # servico de uso unico: (re)gera os dados do momento em dados/.
+  # o "make subir" nao o inicia; quem o usa e o "make restaurar-momento".
+  liga-dados:
+    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA:-2027.1}
+    container_name: jornada_dados_python_dados
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      TZ: America/Sao_Paulo
+      HOME: /tmp
+      PYTHONPATH: /app
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command: ["python", "gerador/gerar.py", "--limpar"]
+    restart: "no"
     networks: [liga_net]
 
 networks:

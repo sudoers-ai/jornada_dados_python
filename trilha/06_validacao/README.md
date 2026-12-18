@@ -15,11 +15,13 @@ desconhecida. Jogar fora o inválido em silêncio esconde problema; deixar entra
 O certo é mandar o inválido para a **quarentena**, com o motivo, e garantir que **nenhum**
 pedido some.
 
-## 🎬 Aulas
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
 
-Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
-
-- [Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+- [Contrato de Dados  Evite Problemas e Colabore Melhor](https://www.youtube.com/shorts/34VocKcma38) — corte rápido
+- [Python (1,14) - Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ)
+- [Aula 01 - Qualidade em Dados](https://www.youtube.com/watch?v=FdxxQfWHMeQ)
+<!-- videos:fim -->
 
 ## ✍️ Sua vez
 

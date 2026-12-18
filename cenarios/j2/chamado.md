@@ -1,6 +1,6 @@
 # A API devolveu menos pedidos hoje
 
-**De:** Marina, do time de Dados
+**De:** Bianca, de Dados & BI
 
 > A coleta diaria dos pedidos da Liga (`chamados/j2.py`) grava quantos pedidos
 > vieram em `chamados.coleta`. Hoje o número veio muito abaixo do normal, mas a

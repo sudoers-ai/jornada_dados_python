@@ -19,3 +19,11 @@ pode derrubar o script nem entrar na conta.
 1. Rode e leia o erro: `make rodar f=chamados/j1.py`
 2. Corrija o `chamados/j1.py` (no JupyterLab ou no seu editor) e rode de novo.
 3. Confira: `make conferir c=j1`
+
+<!-- videos:inicio -->
+## 💡 Dica de apoio (grátis)
+
+Esta dica é grátis: o material explica o conceito por trás do chamado, não a resposta.
+
+- [Engenheiro de Dados  Tudo sobre Tipagem de Dados](https://www.youtube.com/shorts/pyyE-6BX-rw) — corte rápido
+<!-- videos:fim -->

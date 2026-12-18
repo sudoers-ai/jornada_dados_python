@@ -51,6 +51,12 @@ devolve o arquivo ao ponto de partida.
 * [ ] Achei e corrigi o erro do trecho escrito com IA
 * [ ] `make conferir e=9` termina com **✅ Etapa 9 conferida**
 
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
+
+- [ETL ou ELT? A escolha certa faz diferença!](https://www.youtube.com/shorts/mx1U1QcI9pk) — corte rápido
+<!-- videos:fim -->
+
 ---
 
 # ➡️ Trilha completa! Siga para os [chamados do dia a dia](../../cenarios/README.md): `make cenarios`

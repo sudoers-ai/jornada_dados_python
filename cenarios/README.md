@@ -33,8 +33,8 @@ As tabelas dos chamados ficam no schema `chamados` do banco.
 | | O chamado | De |
 |---|---|---|
 | `j1` | O script para no arquivo do parceiro | Diego, da Engenharia de Dados |
-| `j2` | A API devolveu menos pedidos hoje | Marina, do time de Dados |
-| `j3` | O financeiro diz que o faturamento está inflado | Carla, do Financeiro |
+| `j2` | A API devolveu menos pedidos hoje | Bianca, de Dados & BI |
+| `j3` | O financeiro diz que o faturamento está inflado | Rafaela, da Controladoria |
 
 A conferência reprova também quem resolve estragando (ver as soluções `errada*` no lugar privado).
 
@@ -44,8 +44,8 @@ O Pleno pede **diagnóstico**: o sintoma é dado, a causa está escondida no scr
 
 | | O chamado | De |
 |---|---|---|
-| `p1` | A API bloqueou a gente | Marina, da Engenharia de Dados |
-| `p2` | O token da API apareceu no diário | Rafael, da Segurança da Informação |
+| `p1` | A API bloqueou a gente | Diego, da Engenharia de Dados |
+| `p2` | O token da API apareceu no diário | Marta, da Prevenção a Fraude |
 | `p3` | A conta não fecha: sumiram pedidos na validação | Diego, da Engenharia de Dados |
 
 ## Os três do Sênior
@@ -54,9 +54,9 @@ O Sênior pede **decisão e trade-off com número**: escolher e justificar, não
 
 | | O chamado | De |
 |---|---|---|
-| `s1` | Três arquivos por dia viraram três mil | Marina, da Engenharia de Dados |
-| `s2` | A carga da madrugada copia os mil pedidos toda noite | Carla, do time de Plataforma |
-| `s3` | O lote ruim chegou à diretoria | Paulo, da Diretoria de Dados |
+| `s1` | Três arquivos por dia viraram três mil | Diego, da Engenharia de Dados |
+| `s2` | A carga da madrugada copia os mil pedidos toda noite | Mariana, da Plataforma de Dados |
+| `s3` | O lote ruim chegou à diretoria | Teresa, diretora de Operações |
 
 Cada um é uma pasta `cenarios/<c>/` com `chamado.md`, `modelo.py`, `cenario.py` e as 3 dicas,
 no mesmo formato do Júnior, e a solução (com as `errada*`) no lugar privado.

@@ -183,6 +183,10 @@ Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playl
 
 - [Python (1.28) - Introdução, manipulação e visualização de Dados no Pandas - Parte 3](https://www.youtube.com/watch?v=2H38IZA3jd8)
 - [Python (1.29) - Introdução, manipulação e visualização de Dados no Pandas - Parte 4](https://www.youtube.com/watch?v=9YFCfzlEEHc)
+
+**Dos dados à informação**
+
+- [Transformando dados em informação](https://medium.com/@aquino.vale/transformando-dados-em-informa%C3%A7%C3%A3o-393c8cb8298d) — artigo
 <!-- videos:fim aprofundar -->
 
 ---

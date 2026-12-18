@@ -4,6 +4,7 @@
 # Gere/confira com: python3 gerar_videos.py [--conferir]
 canal: "@TalkSudoers"
 catalogo: ferramentas/familia/videos/canal_2026-12-18.tsv
+catalogo_medium: ferramentas/familia/videos/medium_2026-12-18.tsv
 curso_readme: README.md
 etapas_glob: trilha/*/README.md
 chamados_path: cenarios/{c}/chamado.md
@@ -72,3 +73,8 @@ aprofundar:
   Pandas, partes 3 e 4:
     - 2H38IZA3jd8
     - 9YFCfzlEEHc
+
+# Artigos do Medium (so ids: o hex no fim da URL, do catalogo do Medium).
+artigos_aprofundar:
+  Dos dados à informação:
+    - 393c8cb8298d

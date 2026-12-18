@@ -36,7 +36,8 @@ def mds():
                 yield os.path.relpath(os.path.join(raiz, n), RAIZ)
 
 
-ALVOS_MAKE = set(re.findall(r"^([a-zA-Z0-9_-]+):", ler("Makefile"), re.M))
+_MK = ler("Makefile") + ("\n" + ler("liga.mk") if os.path.isfile(os.path.join(RAIZ, "liga.mk")) else "")
+ALVOS_MAKE = set(re.findall(r"^([a-zA-Z0-9_-]+):", _MK, re.M))
 ETAPAS_VALIDAS = {str(n) for n in range(0, 10)} | {"N", "<numero da etapa>"}
 CHAMADOS = sorted(d for d in os.listdir(os.path.join(RAIZ, "cenarios"))
                   if os.path.isdir(os.path.join(RAIZ, "cenarios", d)))

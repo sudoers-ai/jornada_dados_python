@@ -59,7 +59,7 @@ nada.
 
 * [ ] **Docker** e **Docker Compose v2**
 * [ ] **`make`** — todos os comandos da trilha começam com ele
-* [ ] ~2 GB de RAM livres e ~2 GB de disco
+* [ ] ~3 GB de RAM livres e ~4 GB de disco
 * [ ] Um navegador (o JupyterLab abre nele, para editar os arquivos e abrir um terminal)
 
 > **Você não precisa instalar Python, pandas nem PostgreSQL.** Tudo roda dentro de containers.
@@ -77,19 +77,36 @@ Além do Docker, falta só o `make`: `sudo apt install make` (Ubuntu/Debian), `s
 
 ---
 
+## 📦 Instalar
+
+Você vai precisar do Docker aberto. Só isso.
+
+1. `make instalar` — baixa as ferramentas prontas da Jornada (só na primeira vez; depois
+   ficam guardadas no seu computador).
+2. `make subir` — liga tudo e deixa o ambiente pronto com os dados da Liga.
+
+Pronto. Comece pela primeira pasta da trilha.
+
+> Dica: se um dia aparecer "há versão nova", é porque a Jornada melhorou as ferramentas.
+> Enquanto você estiver no meio de um desafio, nada muda. Quando quiser atualizar, feche os
+> desafios abertos e rode `make atualizar`.
+
+---
+
 ## ▶️ Começando em 5 minutos
 
 ```bash
 git clone https://github.com/sudoers-ai/jornada_dados_python.git
 cd jornada_dados_python
 make verificar   # confere Docker, portas e memória
+make instalar    # baixa as imagens da Jornada (só na primeira vez)
 make subir       # sobe o banco, a API da Liga e o Python, e gera os dados
 make status      # onde eu parei?
 make conferir e=0  # o ambiente está pronto?
 ```
 
-O `make subir` baixa e monta as imagens na primeira vez (alguns minutos) e **gera os dados da
-Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:9302), onde você
+O `make instalar` baixa as imagens da família da Jornada na primeira vez (alguns minutos;
+depois ficam guardadas no seu computador). O `make subir` liga tudo e **gera os dados da Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:9302), onde você
 edita os arquivos e abre um terminal. Nas próximas vezes `make subir` é rápido e **não apaga o seu
 trabalho**.
 

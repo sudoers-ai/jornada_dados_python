@@ -187,6 +187,10 @@ Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playl
 **Dos dados à informação**
 
 - [Transformando dados em informação](https://medium.com/@aquino.vale/transformando-dados-em-informa%C3%A7%C3%A3o-393c8cb8298d) — artigo
+
+**Comparar textos com Python**
+
+- [Similaridade entre String](https://medium.com/@aquino.vale/similaridade-entre-string-70f8dc2975c6) — artigo
 <!-- videos:fim aprofundar -->
 
 ---

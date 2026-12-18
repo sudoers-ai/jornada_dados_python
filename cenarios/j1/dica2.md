@@ -1,1 +1,1 @@
-Uma linha defeituosa não pode derrubar o programa. Envolva a conversao de cada linha num `try/except` e, quando falhar, conte a linha como defeituosa em vez de parar.
+Uma linha defeituosa não pode derrubar o programa. Repare que ha dois tipos de defeito: a linha que não converte (o `valor` vem com texto ou vazio) e a linha que vem incompleta (algum campo obrigatorio vazio ou faltando). Trate os dois: envolva a leitura de cada linha num `try/except` e, quando a linha for defeituosa, conte-a como defeituosa em vez de parar.

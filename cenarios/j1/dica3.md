@@ -1,1 +1,1 @@
-No `except`, faca `qtd_ruins += 1` e `continue`. So soma no faturamento e conta como boa quando a conversao deu certo. Linha curta (sem o campo `valor`) também e defeito: `linha['valor']` vem `None`.
+No `except`, faca `qtd_ruins += 1` e `continue`. So soma no faturamento e conta como boa quando a linha esta completa E a conversao deu certo. Antes de converter, descarte a linha que tem algum campo obrigatorio vazio ou faltando: campo vazio vem `""` e campo faltando (linha curta) vem `None` (ex.: `linha['valor']`). Qualquer um dos dois ja conta como defeito.

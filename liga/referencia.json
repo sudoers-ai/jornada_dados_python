@@ -1,0 +1,35 @@
+{
+  "etapa1": {
+    "qtd_pedidos": 1000,
+    "faturamento_total": 215908.6
+  },
+  "etapa3": {
+    "csv": [
+      320,
+      30
+    ],
+    "json": [
+      54,
+      6
+    ],
+    "parquet": [
+      60,
+      0
+    ]
+  },
+  "etapa4": {
+    "total": 1000
+  },
+  "etapa6": {
+    "validos": 960,
+    "quarentena": 40,
+    "total": 1000
+  },
+  "etapa8": {
+    "validos": 960
+  },
+  "etapa9": {
+    "validos": 960,
+    "quarentena": 40
+  }
+}

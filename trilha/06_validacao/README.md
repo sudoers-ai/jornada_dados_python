@@ -1,0 +1,61 @@
+# 6️⃣ Validação
+
+> ⬅️ Anterior: [5. Exceções e configuração](../05_excecoes_e_configuracao/README.md) · [README principal](../../README.md) · Etapa 6 de 9
+
+| | |
+|---|---|
+| **Você constrói** | a validação de esquema, tipo e domínio, com quarentena |
+| **O arquivo** | [`pipeline/etapa6_validacao.py`](../../pipeline/etapa6_validacao.py) |
+| **A prova** | `make conferir e=6` |
+
+## 🎯 Por que esta etapa existe
+
+Nem todo pedido que chega é válido: UF que não existe, preço zerado, forma de pagamento
+desconhecida. Jogar fora o inválido em silêncio esconde problema; deixar entrar suja o dado.
+O certo é mandar o inválido para a **quarentena**, com o motivo, e garantir que **nenhum**
+pedido some.
+
+## 🎬 Aulas
+
+Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
+
+- [Listas, tuplas, sets e dicionários](https://www.youtube.com/watch?v=O2inXBvcvrQ&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+
+## ✍️ Sua vez
+
+Em `pipeline/etapa6_validacao.py`, escreva `problemas(pedido)` (a lista de regras que ele
+quebra) e `validar(pedidos)` (devolve `validos, quarentena`). As regras estão no docstring e
+em `pipeline/comum.py` (`UFS_VALIDAS`, `PAGAMENTOS_VALIDOS`).
+
+## ✅ A prova
+
+No terminal, na pasta do repositório:
+
+```bash
+make conferir e=6
+```
+
+```text
+Conferindo a etapa 6 - Validação (trilha/06_validacao/README.md)
+
+  ✅ nenhum pedido some: 960 + 40 = 1000 (esperado 1000)
+  ✅ 960 pedidos válidos (esperado 960)
+  ✅ 40 pedidos em quarentena (esperado 40)
+
+✅ Etapa 6 conferida. Roteiro seguinte: trilha/07_testes/README.md
+```
+
+A conferência olha o **estado**: ela importa o seu código, roda as suas funções e compara com
+os números de referência (fixos, porque os dados têm semente fixa). Saiu `❌`? A linha dele diz o
+que está diferente. Travou? `make gabarito e=6` aplica a resposta pronta; `make refazer e=6`
+devolve o arquivo ao ponto de partida.
+
+## ✔️ Antes de seguir
+
+* [ ] Sei escrever regras de validação de esquema, tipo e domínio
+* [ ] Sei separar o inválido sem perder nenhum registro
+* [ ] `make conferir e=6` termina com **✅ Etapa 6 conferida**
+
+---
+
+# ➡️ Continue em [trilha/07_testes/README.md](../07_testes/README.md)

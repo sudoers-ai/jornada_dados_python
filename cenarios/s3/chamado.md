@@ -1,6 +1,6 @@
 # O lote ruim chegou a diretoria
 
-**De:** Paulo, da Diretoria de Dados
+**De:** Teresa, diretora de Operações
 
 > Dois lotes de pedidos chegam para publicar: `chamados.lote_bom` e `chamados.lote_ruim`.
 > Um deles veio cheio de pedido invalido (UF que não existe) e, mesmo assim, foi parar no

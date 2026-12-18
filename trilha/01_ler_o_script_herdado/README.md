@@ -44,7 +44,7 @@ make conferir e=1
 Conferindo a etapa 1 - Ler o script herdado (trilha/01_ler_o_script_herdado/README.md)
 
   ✅ pedidos: 1000 (o script herdado da 1000)
-  ✅ faturamento: 215908.6 (o script herdado da 215908.6)
+  ✅ faturamento: 9853248.22 (o script herdado da 9853248.22)
 
 ✅ Etapa 1 conferida. Roteiro seguinte: trilha/02_modulos_e_projeto/README.md
 ```

@@ -1,6 +1,6 @@
 # O token da API apareceu no diario
 
-**De:** Rafael, da Seguranca da Informação
+**De:** Marta, da Prevenção a Fraude
 
 > Varrendo os registros do banco, achamos o **token da API da Liga em texto puro**
 > dentro de `chamados.diario`, o diario de execucao que o colega grava. Isso e um

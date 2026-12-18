@@ -1,6 +1,6 @@
 # O financeiro diz que o faturamento esta inflado
 
-**De:** Carla, do Financeiro
+**De:** Rafaela, da Controladoria
 
 > O relatorio diario de faturamento (`chamados/j3.py`) grava o total do dia em
 > `chamados.faturamento`. O financeiro conferiu e diz que o número esta acima do

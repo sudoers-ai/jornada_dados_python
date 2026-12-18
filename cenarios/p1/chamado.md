@@ -1,6 +1,6 @@
 # A API bloqueou a gente
 
-**De:** Marina, da Engenharia de Dados
+**De:** Diego, da Engenharia de Dados
 
 > Precisamos exportar todos os pedidos do dia pela rota `/exportar` da API da
 > Liga. O script do colega, `chamados/p1.py`, puxa as paginas num laco, mas no

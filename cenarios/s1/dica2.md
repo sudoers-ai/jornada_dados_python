@@ -1,0 +1,1 @@
+Leia em lotes com `LIMIT` e `OFFSET`: `SELECT uf, valor FROM chamados.eventos ORDER BY id LIMIT 500 OFFSET 0`, depois `OFFSET 500`, e assim por diante, ate vir um lote vazio. A cada lote, some no total por UF (um acumulador que vive FORA do laco, para nao zerar entre os lotes) e registre o lote em `chamados.lotes`.

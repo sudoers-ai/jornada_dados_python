@@ -1,0 +1,1 @@
+Rode o script e olhe o codigo de resposta da API quando ela "bloqueia": e um **429** (muitas requisicoes). Nao e a mesma falha 503 da etapa 4. O 429 quer dizer "voce bateu rapido demais: espere um pouco e tente de novo".

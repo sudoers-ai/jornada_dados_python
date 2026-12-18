@@ -1,0 +1,1 @@
+Olhe cada caminho do laco. Ha um `continue` que descarta o pedido sem antes mandar para a quarentena -- e o do **preco invalido**. Todo invalido tem que virar uma linha em `chamados.quarentena` com o motivo, nunca so um `continue`.

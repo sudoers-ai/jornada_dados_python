@@ -1,0 +1,1 @@
+Rode o script e feche a conta na mao: `make psql`, depois `SELECT (SELECT count(*) FROM chamados.validos) AS validos, (SELECT count(*) FROM chamados.quarentena) AS quarentena;`. A soma da menos que o total do dia. Quantos pedidos sumiram?

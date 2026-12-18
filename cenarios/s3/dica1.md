@@ -1,0 +1,1 @@
+Rode o script e olhe o que foi publicado: `make psql`, `SELECT count(*) FROM chamados.publicado WHERE id_pedido > 500;`. Os pedidos do lote ruim (ids acima de 500) vazaram. O colega filtra linha a linha, mas nunca olha o lote como um todo.

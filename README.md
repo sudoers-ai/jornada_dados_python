@@ -122,7 +122,8 @@ make cenario c=j1    # abre o chamado j1
 make conferir c=j1   # resolveu?
 ```
 
-São 3 do Júnior já prontos (`j1` a `j3`). Pleno e Sênior chegam depois. Detalhes em
+São 9 chamados: 3 do Júnior (`j1` a `j3`), 3 do Pleno (`p1` a `p3`) e 3 do Sênior (`s1` a `s3`).
+O Júnior pede diagnóstico simples; o Pleno, diagnóstico; o Sênior, uma decisão com trade-off. Detalhes em
 [`cenarios/README.md`](./cenarios/README.md).
 
 ---

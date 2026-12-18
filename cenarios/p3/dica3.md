@@ -1,0 +1,1 @@
+Em vez de um `continue` por regra, junte os motivos do pedido numa lista: se a lista nao estiver vazia, o pedido vai para a quarentena com o(s) motivo(s); se estiver vazia, vai para os validos. Assim nenhum pedido se perde, e cada motivo (uf inexistente, preco zerado) fica registrado.

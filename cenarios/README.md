@@ -38,21 +38,29 @@ As tabelas dos chamados ficam no schema `chamados` do banco.
 
 A conferência reprova também quem resolve estragando (ver as soluções `errada*` no lugar privado).
 
-## Os três do Pleno e os três do Sênior
+## Os três do Pleno
 
-**A fazer na etapa B** (outro executor). Os chamados propostos, do plano da disciplina:
+O Pleno pede **diagnóstico**: o sintoma é dado, a causa está escondida no script do colega.
 
-| | Nível | O chamado (proposta) |
-|---|---|---|
-| `p1` | 🟡 Pleno | A API bloqueou a gente (limite de requisições / 429 e espera) |
-| `p2` | 🟡 Pleno | *a definir com o professor* |
-| `p3` | 🟡 Pleno | *a definir com o professor* |
-| `s1` | 🔴 Sênior | Três arquivos por dia viraram três mil (processar em lote, sem estourar a memória) |
-| `s2` | 🔴 Sênior | *a definir com o professor* |
-| `s3` | 🔴 Sênior | *a definir com o professor* |
+| | O chamado | O defeito no script do colega | Está resolvido quando |
+|---|---|---|---|
+| `p1` | A API bloqueou a gente | puxa as páginas de `/exportar`, mas não trata o `429` (limite de requisições) nem espera o `Retry-After`: para no meio | `chamados.exportacao` tem todos os pedidos do dia, com os ids distintos |
+| `p2` | O token da API apareceu no diário | grava o cabeçalho inteiro (com o token) em `chamados.diario` | `chamados.coleta` tem o total; o diário continua, mas sem o token em nenhuma linha |
+| `p3` | A conta não fecha: sumiram pedidos | descarta os pedidos de preço inválido com um `continue`, sem mandá-los para a quarentena | válidos + quarentena = total do dia, e a quarentena tem todos os inválidos com o motivo |
 
-Cada um vira uma pasta `cenarios/<c>/` com `chamado.md`, `modelo.py`, `cenario.py` e as 3 dicas,
-no mesmo formato do Júnior, e a solução (com as `errada*`) no lugar privado.
+## Os três do Sênior
+
+O Sênior pede **decisão e trade-off com número**: escolher e justificar, não só diagnosticar.
+
+| | O chamado | O defeito no script do colega | Está resolvido quando |
+|---|---|---|---|
+| `s1` | Três arquivos por dia viraram três mil | carrega os 3 mil eventos de uma vez (`fetchall`) e estoura a memória | o consolidado por UF bate, em lotes que cobrem os 3 mil, e nenhum lote passa de 500 linhas |
+| `s2` | A carga copia os mil pedidos toda noite | a gravação não é idempotente: a 2ª rodada grava os mil de novo | `chamados.destino` tem os mil sem repetir, e a 2ª rodada grava 0 linhas |
+| `s3` | O lote ruim chegou à diretoria | publica os dois lotes sem portão de qualidade; o lote ruim vaza | só os válidos do lote bom são publicados, o lote ruim é barrado e sua taxa fica registrada |
+
+Cada um é uma pasta `cenarios/<c>/` com `chamado.md`, `modelo.py`, `cenario.py` e as 3 dicas,
+no mesmo formato do Júnior, e a solução (com as `errada*`) no lugar privado. O `p1` usa a rota
+`/exportar` da API da Liga, que devolve `429` com `Retry-After` (um limite de requisições de propósito).
 
 ## Testar
 

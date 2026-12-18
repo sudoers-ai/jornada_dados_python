@@ -1,0 +1,1 @@
+Rode o script e veja `chamados.carga_log` (`make psql`, depois `SELECT * FROM chamados.carga_log;`). As duas rodadas gravaram mil. O destino ficou com cada pedido duas vezes. A carga precisa reconhecer o que ja esta la.

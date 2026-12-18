@@ -1,0 +1,1 @@
+Envolva a busca de cada pagina num laco de tentativas (ex.: ate 5): so avance para a proxima pagina quando a resposta vier 200. E continue paginando ate `total_paginas` (nao pare na pagina 1). Assim voce traz os pedidos de todas as paginas, sem perder os da pagina que foi bloqueada.

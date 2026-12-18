@@ -1,0 +1,1 @@
+Se a taxa do lote passar do limite, **nao publique nenhum** pedido dele: grave uma linha em `chamados.barrados` com o nome do lote e a taxa (arredondada a 2 casas). Se a taxa estiver dentro do limite, publique so os pedidos validos (uf em `UFS_VALIDAS`). Assim o lote bom entra (menos os poucos invalidos) e o lote ruim fica barrado inteiro.

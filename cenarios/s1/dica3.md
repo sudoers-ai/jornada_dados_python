@@ -1,0 +1,1 @@
+O acumulador (`pedidos` e `valor` por UF) precisa ser criado ANTES do laco dos lotes e so atualizado dentro dele -- se voce recriar o acumulador a cada lote, o consolidado so mostra o ultimo lote. No fim, grave um `chamados.consolidado` por UF. O tamanho do lote e seu: qualquer valor de 1 a 500 passa; 500 e o maior que cabe no teto.

@@ -1,0 +1,1 @@
+O problema esta na linha que anota o `cabecalho` no diario: o cabecalho tem o `Authorization: Bearer <token>`. Nunca grave o cabecalho (nem o token) no diario. Registre so o que e seguro: por exemplo "chamando a API" ou "cabecalho enviado (token oculto)".

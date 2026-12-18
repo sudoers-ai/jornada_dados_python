@@ -1,0 +1,1 @@
+Antes de publicar um lote, meca a taxa de invalidos dele: quantos pedidos tem uf fora de `UFS_VALIDAS`, dividido pelo total do lote. O lote bom da uma taxa baixa (~2%) e o lote ruim uma taxa alta (~30%). Escolha um limite no meio (por exemplo 5% a 10%).

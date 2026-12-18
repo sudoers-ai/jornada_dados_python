@@ -1,0 +1,1 @@
+O `cur.rowcount` depois de cada INSERT diz se a linha entrou (1) ou foi ignorada (0). Some isso para saber quantas linhas a rodada gravou de verdade: na 2a rodada, com `ON CONFLICT DO NOTHING`, a soma tem de ser 0. Evite apagar tudo e recarregar (TRUNCATE + INSERT): isso reescreve os mil toda vez -- nao e o que o chamado pede.

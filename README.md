@@ -147,12 +147,43 @@ O Júnior pede diagnóstico simples; o Pleno, diagnóstico; o Sênior, uma decis
 
 ---
 
-## 📺 Recursos complementares
+<!-- videos:inicio apoio -->
+## 📚 Material de apoio
 
-O [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playlist?list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP) do canal
-[@TalkSudoers](https://www.youtube.com/@TalkSudoers) acompanha a trilha. Cada etapa linka as aulas
-que a ajudam (as etapas de pipeline — API, validação, testes, idempotência — não têm aula no curso,
-e seguem só pelo roteiro).
+Cortes rápidos sobre linguagens e tipos de dados.
+
+**Linguagens e paradigmas de programação**
+
+- [Evolução das Linguagens de Programação  De Binário a Python](https://www.youtube.com/shorts/KqLuSJtyWAw)
+- [Python vs Scala  Qual Linguagem Aprender em 2026](https://www.youtube.com/shorts/3NsRk4yxjJo)
+
+**Tipos de dados**
+
+- [Desvendando os Tipos de Dados  Guia Completo para Iniciantes](https://www.youtube.com/shorts/fAVSGd-krfk)
+- [Transformação de Dados  Como Converter Small Int em Int e Vice Versa](https://www.youtube.com/shorts/VahaSybxQcs)
+<!-- videos:fim apoio -->
+
+<!-- videos:inicio aprofundar -->
+## Para aprofundar
+
+Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playlist?list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP) que não ficaram em nenhuma etapa da trilha.
+
+**Ambiente e comandos do Python**
+
+- [Python (1.09) - IDE Jupyter](https://www.youtube.com/watch?v=IXY5UTl9W5s)
+- [Python (1.10) - Comandos e funções importantes](https://www.youtube.com/watch?v=M9a9kLTjtw4)
+- [Python (1.11) - Comandos e funções importantes (parte 2)](https://www.youtube.com/watch?v=ejx9GIEYm7Y)
+
+**Manipulação de strings**
+
+- [Python (1.18) - Manipulação de Strings](https://www.youtube.com/watch?v=mtrfnjeBCoU)
+- [Python (1.19) - Manipulação de Strings](https://www.youtube.com/watch?v=aEy_AahvQD0)
+
+**Pandas, partes 3 e 4**
+
+- [Python (1.28) - Introdução, manipulação e visualização de Dados no Pandas - Parte 3](https://www.youtube.com/watch?v=2H38IZA3jd8)
+- [Python (1.29) - Introdução, manipulação e visualização de Dados no Pandas - Parte 4](https://www.youtube.com/watch?v=9YFCfzlEEHc)
+<!-- videos:fim aprofundar -->
 
 ---
 

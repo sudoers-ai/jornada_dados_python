@@ -133,6 +133,7 @@ testar-trilha: ## (manutencao) aplica o gabarito de todas as etapas, em ordem, e
 testar-docs: ## (manutencao) confere links, comandos e a familia de imagens
 	@python3 tests/conferir_docs.py
 	@python3 checar_familia.py .
+	@$(MAKE) --no-print-directory conferir-videos
 
 testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem solucao + docs
 	@bash scripts/esperar.sh

@@ -16,3 +16,9 @@ pagamento conhecida, campos preenchidos).
 1. Rode: `make rodar f=chamados/j3.py` e veja o que ele grava.
 2. Corrija o `chamados/j3.py` e rode de novo.
 3. Confira: `make conferir c=j3`
+
+<!-- videos:inicio -->
+## 🎬 Vídeos que ajudam neste chamado
+
+- [Qualidade de Dados  Negócio Define, Você Executa!](https://www.youtube.com/shorts/Hg0D4-jEIWA) — corte rápido
+<!-- videos:fim -->

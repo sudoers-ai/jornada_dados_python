@@ -14,14 +14,15 @@ Um pipeline confiável separa responsabilidades: **ler** de onde o dado vem, **t
 os tipos e o formato, e **gravar** no destino. Cada parte precisa rodar sozinha, para você
 testar e trocar uma sem mexer nas outras. É a base de todo o resto da trilha.
 
-## 🎬 Aulas
+<!-- videos:inicio -->
+## 🎬 Vídeos desta etapa
 
-Do *Curso Python para Engenheiro de Dados* no canal [@TalkSudoers](https://www.youtube.com/@TalkSudoers):
-
-- [Funções (parte 2)](https://www.youtube.com/watch?v=o_pZgKb33O4&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Funções (parte 3)](https://www.youtube.com/watch?v=ep43Y_KtHiY&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Módulos e pacotes](https://www.youtube.com/watch?v=dd0xaaw7bW0&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
-- [Classes e objetos](https://www.youtube.com/watch?v=xvpxZWWON4w&list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP)
+- [Paradigmas de Programação  Imperativo, OO e Funcional](https://www.youtube.com/shorts/rmK3gbu-ymk) — corte rápido
+- [Python (1.16) - Funções parte 2](https://www.youtube.com/watch?v=o_pZgKb33O4)
+- [Python (1.17) Funções - parte 3](https://www.youtube.com/watch?v=ep43Y_KtHiY)
+- [Python (1.25) - Módulos e Pacotes](https://www.youtube.com/watch?v=dd0xaaw7bW0)
+- [Python (1.20) - Classes e Objetos](https://www.youtube.com/watch?v=xvpxZWWON4w)
+<!-- videos:fim -->
 
 ## ✍️ Sua vez
 

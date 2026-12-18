@@ -1,5 +1,7 @@
 # 🐍 Liga Sudoers — Python para Engenharia de Dados
 
+<!-- JORNADA_NOME: pendente -->
+
 > Parte da **Jornada de Dados**. Um script herdado carrega os pedidos da Liga. Quando falha no
 > meio, alguém apaga tudo e roda de novo. Nesta disciplina você transforma esse script num
 > **pipeline confiável**: lido, testado, validado e seguro para rodar de novo.
@@ -87,7 +89,7 @@ make conferir e=0  # o ambiente está pronto?
 ```
 
 O `make subir` baixa e monta as imagens na primeira vez (alguns minutos) e **gera os dados da
-Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:8902), onde você
+Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:9302), onde você
 edita os arquivos e abre um terminal. Nas próximas vezes `make subir` é rápido e **não apaga o seu
 trabalho**.
 
@@ -128,7 +130,7 @@ O Júnior pede diagnóstico simples; o Pleno, diagnóstico; o Sênior, uma decis
 
 ---
 
-## 🎬 As aulas
+## 📺 Recursos complementares
 
 O [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playlist?list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP) do canal
 [@TalkSudoers](https://www.youtube.com/@TalkSudoers) acompanha a trilha. Cada etapa linka as aulas

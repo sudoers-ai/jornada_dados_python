@@ -1,1 +1,1 @@
-A chave de um pedido e o `id_pedido`. Crie o `chamados.destino` com `id_pedido int PRIMARY KEY` e grave com `INSERT ... ON CONFLICT (id_pedido) DO NOTHING`: na primeira rodada entram os mil; na segunda, o banco ignora os que ja existem e nao grava nada.
+A chave de um pedido e o `id_pedido`. Crie o `chamados.destino` com `id_pedido int PRIMARY KEY` e grave com `INSERT ... ON CONFLICT (id_pedido) DO NOTHING`: na primeira rodada entram os mil; na segunda, o banco ignora os que ja existem e não grava nada.

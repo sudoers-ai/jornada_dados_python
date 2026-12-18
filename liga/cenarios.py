@@ -15,7 +15,7 @@ Cada chamado e uma pasta cenarios/<c>/:
     modelo.py             o script do colega: vira chamados/<c>.py (voce edita)
     cenario.py            abrir(), desfazer() e conferir(aberto_em)
 
-O repositorio nao sabe de moedas: o relogio e as moedas sao do app. O estado
+O repositorio nao sabe de tokens: o relogio e os tokens de conhecimento sao da Jornada. O estado
 fica em .cenarios.json (fora do git).
 """
 import datetime
@@ -101,7 +101,7 @@ def erro_curto(e):
 
 
 def endereco(c):
-    return "http://localhost:%s/lab/tree/chamados/%s.py" % (os.getenv("PORTA_APP", "8902"), c)
+    return "http://localhost:%s/lab/tree/chamados/%s.py" % (os.getenv("PORTA_APP", "9302"), c)
 
 
 def desconhecido(c):

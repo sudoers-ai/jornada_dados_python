@@ -1,6 +1,6 @@
 # O token da API apareceu no diario
 
-**De:** Rafael, da Seguranca da Informacao
+**De:** Rafael, da Seguranca da Informação
 
 > Varrendo os registros do banco, achamos o **token da API da Liga em texto puro**
 > dentro de `chamados.diario`, o diario de execucao que o colega grava. Isso e um
@@ -9,7 +9,7 @@
 > que faz no diario. Precisamos do diario, mas **sem o token dentro dele**.
 
 **Esta resolvido quando:** `chamados.coleta` tem o total de pedidos que a API informou,
-o `chamados.diario` continua registrando a execucao (nao pode ficar vazio) e **nenhuma
+o `chamados.diario` continua registrando a execucao (não pode ficar vazio) e **nenhuma
 linha do diario contem o token**.
 
 ## Como resolver

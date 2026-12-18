@@ -64,8 +64,8 @@ status:      ## onde eu parei? os servicos e o resumo de cada etapa
 
 enderecos:   ## mostra os enderecos para abrir no navegador
 	@echo ""
-	@echo "  JupyterLab (editor + terminal)   http://localhost:$${PORTA_APP:-8902}"
-	@echo "  API da Liga (so para espiar)     http://localhost:$${PORTA_API:-8102}/docs"
+	@echo "  JupyterLab (editor + terminal)   http://localhost:$${PORTA_APP:-9302}"
+	@echo "  API da Liga (so para espiar)     http://localhost:$${PORTA_API:-9301}/docs"
 	@echo ""
 
 derruba:     ## para os containers (MANTEM os dados e o seu trabalho)

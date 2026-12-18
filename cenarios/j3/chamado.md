@@ -3,12 +3,12 @@
 **De:** Carla, do Financeiro
 
 > O relatorio diario de faturamento (`chamados/j3.py`) grava o total do dia em
-> `chamados.faturamento`. O financeiro conferiu e diz que o numero esta acima do
-> real, e que a contagem de pedidos tambem nao bate. O script le o
-> `dados/pedidos.csv` e soma tudo. Veja o que esta entrando que nao devia.
+> `chamados.faturamento`. O financeiro conferiu e diz que o número esta acima do
+> real, e que a contagem de pedidos também não bate. O script le o
+> `dados/pedidos.csv` e soma tudo. Veja o que esta entrando que não devia.
 
 **Esta resolvido quando:** `chamados.faturamento` tem a contagem e o valor
-**so dos pedidos validos** (UF que existe, preco e quantidade positivos, forma de
+**so dos pedidos validos** (UF que existe, preço e quantidade positivos, forma de
 pagamento conhecida, campos preenchidos).
 
 ## Como resolver

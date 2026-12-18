@@ -4,7 +4,7 @@
 
 > O parceiro manda as vendas do dia num CSV (`dados/parceiros/vendas.csv`), e
 > esse arquivo sempre vem com algumas linhas tortas. O script do estagiario,
-> `chamados/j1.py`, quebra no meio com um erro de conversao e nao grava nada: a
+> `chamados/j1.py`, quebra no meio com um erro de conversao e não grava nada: a
 > tabela `chamados.vendas_resumo` fica vazia. Precisamos do resumo do dia.
 
 **Esta resolvido quando:** `chamados.vendas_resumo` tem as linhas boas contadas,

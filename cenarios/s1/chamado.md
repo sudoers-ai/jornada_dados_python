@@ -12,15 +12,15 @@
 UF (igual ao que sai dos 3 mil eventos), o trabalho foi feito **em lotes** que cobrem
 todos os eventos, e **nenhum lote passou de 500 linhas** (o teto que cabe na memoria).
 
-## A decisao
+## A decisão
 
 Lote **menor** gasta menos memoria, mas faz mais idas ao banco; lote **maior** vai mais
-rapido, mas volta a pesar na memoria. Escolha um tamanho **ate 500** e registre cada lote
-em `chamados.lotes` (numero do lote, quantas linhas). A soma das linhas dos lotes tem de
+rapido, mas volta a pesar na memoria. Escolha um tamanho **até 500** e registre cada lote
+em `chamados.lotes` (número do lote, quantas linhas). A soma das linhas dos lotes tem de
 dar 3000.
 
 ## Como resolver
 
 1. Rode: `make rodar f=chamados/s1.py` (na maquina da aula ele ainda roda, mas carrega tudo de uma vez).
-2. Troque a leitura "tudo de uma vez" por lotes de ate 500 linhas; acumule o total por UF entre os lotes.
+2. Troque a leitura "tudo de uma vez" por lotes de até 500 linhas; acumule o total por UF entre os lotes.
 3. Confira: `make conferir c=s1`

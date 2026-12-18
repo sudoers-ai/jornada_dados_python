@@ -4,9 +4,9 @@ set -uo pipefail
 V="\033[92m"; A="\033[93m"; R="\033[91m"; N="\033[1m"; F="\033[0m"
 [ -f .env ] && set -a && . ./.env && set +a
 
-PORTA_POSTGRES="${PORTA_POSTGRES:-5452}"
-PORTA_APP="${PORTA_APP:-8902}"
-PORTA_API="${PORTA_API:-8102}"
+PORTA_POSTGRES="${PORTA_POSTGRES:-9300}"
+PORTA_APP="${PORTA_APP:-9302}"
+PORTA_API="${PORTA_API:-9301}"
 erros=0
 
 ok()    { echo -e "  ${V}✅${F} $1"; }

@@ -7,7 +7,7 @@ do dia paginados e com autenticacao. Ele roda no container `api` (so biblioteca
 padrao do Python) e so existe para a trilha: a etapa 4 consome a paginacao e a
 etapa 5 trata as falhas que ele provoca de proposito.
 
-Veja os endpoints em http://localhost:8102/docs (ou a porta do seu `.env`).
+Veja os endpoints em http://localhost:9301/docs (ou a porta do seu `.env`).
 
 - `GET /saude` — diz que esta no ar.
 - `GET /pedidos?pagina=1&tamanho=50` — uma pagina de pedidos. Exige o cabecalho
@@ -17,5 +17,5 @@ Veja os endpoints em http://localhost:8102/docs (ou a porta do seu `.env`).
 A **pagina 7** falha com **503** nas duas primeiras tentativas depois de cada
 recarregamento: e por isso que a etapa 5 pede retentativas com espera.
 
-O token nao fica no codigo do pipeline: ele chega pela variavel de ambiente
+O token não fica no código do pipeline: ele chega pela variavel de ambiente
 `LIGA_API_TOKEN` (veja o `docker-compose.yml`). Essa e a licao da etapa 5.

@@ -3,7 +3,7 @@
 **De:** Paulo, da Diretoria de Dados
 
 > Dois lotes de pedidos chegam para publicar: `chamados.lote_bom` e `chamados.lote_ruim`.
-> Um deles veio cheio de pedido invalido (UF que nao existe) e, mesmo assim, foi parar no
+> Um deles veio cheio de pedido invalido (UF que não existe) e, mesmo assim, foi parar no
 > relatorio que a diretoria olha. O script do colega, `chamados/s3.py`, publica os dois
 > sem olhar a qualidade. Precisamos de um **portao**: medir a taxa de invalidos de cada
 > lote e **barrar o lote inteiro** quando a taxa passar do limite, deixando passar o lote
@@ -13,9 +13,9 @@
 **nenhum** pedido do lote ruim foi publicado, e `chamados.barrados` registra o lote ruim
 com a sua taxa de invalidos.
 
-## A decisao
+## A decisão
 
-O limite e seu, mas tem um trade-off: um limite **baixo demais** barra ate o lote bom (que
+O limite e seu, mas tem um trade-off: um limite **baixo demais** barra até o lote bom (que
 tem um resto normal de invalidos); **alto demais** deixa o lote ruim passar. Olhe as duas
 taxas, escolha um limite no meio e registre a taxa de cada lote barrado em `chamados.barrados`.
 

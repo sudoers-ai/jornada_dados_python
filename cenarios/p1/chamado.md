@@ -13,6 +13,6 @@ mesma quantidade de ids distintos (nenhum perdido nem repetido).
 
 ## Como resolver
 
-1. Rode e leia o erro: `make rodar f=chamados/p1.py`. Que codigo a API devolveu?
+1. Rode e leia o erro: `make rodar f=chamados/p1.py`. Que código a API devolveu?
 2. Corrija o `chamados/p1.py` (no JupyterLab ou no seu editor) e rode de novo.
 3. Confira: `make conferir c=p1`

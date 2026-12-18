@@ -22,7 +22,7 @@ services:
       POSTGRES_PASSWORD: password
       POSTGRES_DB: liga_sudoers
     ports:
-      - "127.0.0.1:${PORTA_POSTGRES:-5452}:5432"
+      - "127.0.0.1:${PORTA_POSTGRES:-9300}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -41,7 +41,7 @@ services:
       API_TOKEN: liga-sudoers-2026
     command: ["python", "-u", "/app/servico_api/servidor.py"]
     ports:
-      - "127.0.0.1:${PORTA_API:-8102}:8000"
+      - "127.0.0.1:${PORTA_API:-9301}:8000"
     volumes:
       - ./:/app:ro
     healthcheck:
@@ -68,7 +68,7 @@ services:
       LIGA_API_TOKEN: liga-sudoers-2026
       PYTHONPATH: /app
     ports:
-      - "127.0.0.1:${PORTA_APP:-8902}:8888"
+      - "127.0.0.1:${PORTA_APP:-9302}:8888"
     volumes:
       - ./:/app
     working_dir: /app

@@ -1,0 +1,144 @@
+# 🐍 Liga Sudoers — Python para Engenharia de Dados
+
+> Parte da **Jornada de Dados**. Um script herdado carrega os pedidos da Liga. Quando falha no
+> meio, alguém apaga tudo e roda de novo. Nesta disciplina você transforma esse script num
+> **pipeline confiável**: lido, testado, validado e seguro para rodar de novo.
+>
+> Este repositório é **autocontido**: não depende de nenhum outro. Você só precisa de Docker e
+> `make`. **Nada acessa a internet durante a trilha** — até a API da Liga é um serviço local.
+
+---
+
+## 🎯 O que você vai aprender
+
+Não é "a sintaxe do Python" (embora as duas primeiras etapas sejam uma base guiada para quem
+nunca programou). É **como se escreve um pipeline de dados que não quebra**: separar
+responsabilidades, ler formatos defeituosos, consumir uma API paginada e instável, tirar a senha
+do código, validar o dado, testar de verdade e gravar de um jeito que rodar de novo não estrague
+nada.
+
+| Conceito | A pergunta que ele responde |
+|---|---|
+| **Funções e módulos** | "Como quebro um bloco só em partes que rodam sozinhas?" |
+| **Formatos com defeito** | "O que faço com as linhas tortas do arquivo?" |
+| **Paginação e autenticação** | "Como trago tudo da API sem perder nem repetir?" |
+| **Configuração e segredos** | "Onde fica a senha, se não no código?" |
+| **Validação e quarentena** | "Onde param os registros inválidos?" |
+| **Testes** | "Como sei que o meu código pega o defeito?" |
+| **Idempotência** | "Posso rodar de novo sem medo?" |
+
+---
+
+## 🧭 Como a disciplina funciona
+
+```
+  VOCÊ CONSTRÓI            O REPOSITÓRIO CONFERE              VOCÊ SEGUE
+┌─────────────────┐     ┌───────────────────────────┐     ┌──────────────────────┐
+│ código Python   │     │ make conferir e=N         │     │ make status          │
+│ em pipeline/    │ ──► │                           │ ──► │  onde parei?         │
+│ (uma etapa      │     │ ✅ bate com a referência  │     │ make gabarito e=N    │
+│  por vez)       │     │ ❌ diz o número que falta │     │  travei              │
+└─────────────────┘     └───────────────────────────┘     └──────────────────────┘
+```
+
+1. **Cada etapa tem um roteiro** (um README em `trilha/`) e um arquivo em `pipeline/` com um
+   `# ✍️ Sua vez` para você completar.
+2. **Toda etapa termina com uma prova.** O `make conferir e=N` **roda o seu código** e compara o
+   resultado com os números de referência. Como os dados são gerados com **semente fixa**, o número
+   é o mesmo em qualquer máquina.
+3. **Dois comandos dizem onde você está.** `make status` mostra o placar; `make conferir e=N`
+   confere a etapa `N`, item por item.
+4. **Travou?** Toda etapa tem gabarito: `make gabarito e=N` aplica a resposta; `make refazer e=N`
+   devolve o arquivo ao ponto de partida.
+
+---
+
+## ✅ Pré-requisitos
+
+* [ ] **Docker** e **Docker Compose v2**
+* [ ] **`make`** — todos os comandos da trilha começam com ele
+* [ ] ~2 GB de RAM livres e ~2 GB de disco
+* [ ] Um navegador (o JupyterLab abre nele, para editar os arquivos e abrir um terminal)
+
+> **Você não precisa instalar Python, pandas nem PostgreSQL.** Tudo roda dentro de containers.
+
+### 🪟 Estou no Windows (a maioria da turma)
+
+Siga primeiro o guia **[Preparando o Windows](./docs/windows.md)**. Ele instala o WSL2, o Docker
+Desktop e o `make`, uma vez só. No Windows, **todos os comandos da trilha são digitados no terminal
+do Ubuntu (WSL)**, nunca no PowerShell.
+
+### 🐧 Estou no Linux ou no Mac
+
+Além do Docker, falta só o `make`: `sudo apt install make` (Ubuntu/Debian), `sudo dnf install make`
+(Fedora) ou `xcode-select --install` (Mac).
+
+---
+
+## ▶️ Começando em 5 minutos
+
+```bash
+git clone https://github.com/sudoers-ai/jornada_dados_python.git
+cd jornada_dados_python
+make verificar   # confere Docker, portas e memória
+make subir       # sobe o banco, a API da Liga e o Python, e gera os dados
+make status      # onde eu parei?
+make conferir e=0  # o ambiente está pronto?
+```
+
+O `make subir` baixa e monta as imagens na primeira vez (alguns minutos) e **gera os dados da
+Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:8902), onde você
+edita os arquivos e abre um terminal. Nas próximas vezes `make subir` é rápido e **não apaga o seu
+trabalho**.
+
+---
+
+## 🗺️ A trilha
+
+Nove etapas. Leia o roteiro, complete o arquivo em `pipeline/`, confira. As duas primeiras são uma
+**base guiada** (extra, não contam na nota); as outras sete **contam**.
+
+| # | Etapa | Você constrói | A prova |
+|---|---|---|---|
+| 1 | [Ler o script herdado](./trilha/01_ler_o_script_herdado/README.md) _(extra)_ | funções com tipos | `make conferir e=1` |
+| 2 | [Módulos e projeto](./trilha/02_modulos_e_projeto/README.md) _(extra)_ | ler, transformar, gravar | `make conferir e=2` |
+| 3 | [CSV, JSON e Parquet](./trilha/03_csv_json_parquet/README.md) | leitura de formatos com defeito | `make conferir e=3` |
+| 4 | [A API da Liga](./trilha/04_a_api_da_liga/README.md) | busca paginada e autenticada | `make conferir e=4` |
+| 5 | [Exceções e configuração](./trilha/05_excecoes_e_configuracao/README.md) | erros tratados, token fora do código | `make conferir e=5` |
+| 6 | [Validação](./trilha/06_validacao/README.md) | esquema, tipo e domínio, com quarentena | `make conferir e=6` |
+| 7 | [Testes](./trilha/07_testes/README.md) | pytest que pega o defeito | `make conferir e=7` |
+| 8 | [Logs, retries e idempotência](./trilha/08_logs_retries_idempotencia/README.md) | carga que roda de novo | `make conferir e=8` |
+| 9 | [O pipeline entregue](./trilha/09_o_pipeline_entregue/README.md) | o pipeline completo | `make conferir e=9` |
+
+---
+
+## 🚨 Os chamados do dia a dia
+
+Terminou a trilha? Comece os chamados: alguém relata um problema, sem dizer a causa, e você resolve.
+
+```bash
+make cenarios        # a lista dos chamados
+make cenario c=j1    # abre o chamado j1
+make conferir c=j1   # resolveu?
+```
+
+São 3 do Júnior já prontos (`j1` a `j3`). Pleno e Sênior chegam depois. Detalhes em
+[`cenarios/README.md`](./cenarios/README.md).
+
+---
+
+## 🎬 As aulas
+
+O [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playlist?list=PLD3-a_5KsN3kGMyVbxtoaioFqmJd4mgHP) do canal
+[@TalkSudoers](https://www.youtube.com/@TalkSudoers) acompanha a trilha. Cada etapa linka as aulas
+que a ajudam (as etapas de pipeline — API, validação, testes, idempotência — não têm aula no curso,
+e seguem só pelo roteiro).
+
+---
+
+## 🆘 Ajuda
+
+* **Comandos:** [docs/comandos.md](./docs/comandos.md) — o que cada `make` faz.
+* **Deu errado:** [docs/faq.md](./docs/faq.md).
+* **Checklist:** [docs/checklist.md](./docs/checklist.md).
+* **Juntar tudo para o instrutor:** `make diagnostico`.

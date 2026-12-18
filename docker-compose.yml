@@ -36,7 +36,7 @@ services:
     networks: [liga_net]
 
   api:
-    image: ghcr.io/sudoers-ai/liga-base:${FAMILIA}
+    image: ghcr.io/sudoers-ai/liga-base:${FAMILIA:-2027.1}
     container_name: jornada_dados_python_api
     environment:
       TZ: America/Sao_Paulo
@@ -55,7 +55,7 @@ services:
     networks: [liga_net]
 
   app:
-    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA}
+    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA:-2027.1}
     container_name: jornada_dados_python_app
     # roda com o SEU usuario: os arquivos que voce salvar continuam seus
     user: "${UID:-1000}:${GID:-1000}"
@@ -101,7 +101,7 @@ services:
   # servico de uso unico: (re)gera os dados do momento em dados/.
   # o "make subir" nao o inicia; quem o usa e o "make restaurar-momento".
   liga-dados:
-    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA}
+    image: ghcr.io/sudoers-ai/liga-jupyter:${FAMILIA:-2027.1}
     container_name: jornada_dados_python_dados
     user: "${UID:-1000}:${GID:-1000}"
     environment:

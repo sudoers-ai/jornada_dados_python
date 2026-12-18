@@ -33,7 +33,7 @@ LIGA_VOLUME_BANCO  := pgdata
 LIGA_CMD_MOMENTO    = sed -n 's/.*"momento"[^"]*"\([^"]*\)".*/\1/p' dados/MOMENTO.json 2>/dev/null
 include liga.mk
 
-.PHONY: ajuda verificar subir carregar status derruba limpar logs consertar diagnostico \
+.PHONY: guarda-apagar ajuda verificar subir carregar status derruba limpar logs consertar diagnostico \
         enderecos psql conferir progresso gabarito refazer rodar pipeline \
         testar-trilha testar-docs testar-sem-solucao testar-com-solucao \
         cenario dica cenarios testar-cenarios
@@ -135,7 +135,15 @@ testar-docs: ## (manutencao) confere links, comandos e a familia de imagens
 	@python3 checar_familia.py .
 	@$(MAKE) --no-print-directory conferir-videos
 
-testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem solucao + docs
+# Guarda: a prova publica apaga e refaz o seu trabalho (chamados/) para testar do zero.
+# So roda no CI (CI=true) ou com SIM=1; sem isso explica e sai sem apagar nada.
+guarda-apagar:
+	@if [ "$${CI:-}" = "true" ] || [ "$(SIM)" = "1" ]; then exit 0; fi; \
+	  echo "Esta prova apaga e refaz chamados/."; \
+	  echo "Nada foi apagado. Rode só numa cópia de teste, com SIM=1 (make testar-sem-solucao SIM=1)."; \
+	  exit 1
+
+testar-sem-solucao: guarda-apagar subir ## (prova publica) etapas e chamados reprovam sem solucao + docs
 	@bash scripts/esperar.sh
 	@$(PY) tests/testar_sem_solucao.py
 	@$(MAKE) --no-print-directory testar-cenarios
@@ -143,6 +151,7 @@ testar-sem-solucao: subir ## (prova publica) etapas e chamados reprovam sem solu
 
 testar-com-solucao: subir ## (prova privada) aplica SOLUCOES=<pasta>: solucoes aprovam, erradas reprovam
 	@test -n "$(SOLUCOES)" || { echo "uso: make testar-com-solucao SOLUCOES=<pasta>"; exit 1; }
+	@test -d "$(SOLUCOES)" || { echo "A pasta de soluções não existe: $(SOLUCOES)"; exit 1; }
 	@$(MAKE) --no-print-directory testar-trilha
 	@$(MAKE) --no-print-directory testar-cenarios s=$(SOLUCOES)
 	@$(MAKE) --no-print-directory testar-docs

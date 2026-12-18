@@ -1,0 +1,92 @@
+# ==========================================================================
+# Liga Sudoers - Python para Engenharia de Dados
+#
+#   postgres   o banco onde o pipeline grava os pedidos da Liga
+#   api        a API da Liga: serve os pedidos paginados, com falhas de proposito
+#   app        Python, pytest e o JupyterLab: onde voce trabalha
+#
+# Repositorio AUTOCONTIDO: nao depende de nenhum outro repo no ar, e NADA
+# acessa a internet durante a trilha. A API da Liga e um servico local.
+# As portas so ficam visiveis na sua maquina (127.0.0.1).
+# ==========================================================================
+name: jornada_dados_python
+
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: jornada_dados_python_postgres
+    environment:
+      TZ: America/Sao_Paulo
+      POSTGRES_USER: sudoers
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: liga_sudoers
+    ports:
+      - "127.0.0.1:${PORTA_POSTGRES:-5452}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U sudoers -d liga_sudoers"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    networks: [liga_net]
+
+  api:
+    image: python:3.12-slim
+    container_name: jornada_dados_python_api
+    environment:
+      TZ: America/Sao_Paulo
+      PYTHONUNBUFFERED: "1"
+      API_TOKEN: liga-sudoers-2026
+    command: ["python", "-u", "/app/servico_api/servidor.py"]
+    ports:
+      - "127.0.0.1:${PORTA_API:-8102}:8000"
+    volumes:
+      - ./:/app:ro
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/saude')\""]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    networks: [liga_net]
+
+  app:
+    build: ./ferramentas
+    image: jornada_dados_python/app
+    container_name: jornada_dados_python_app
+    # roda com o SEU usuario: os arquivos que voce salvar continuam seus
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      TZ: America/Sao_Paulo
+      PGHOST: postgres
+      PGUSER: sudoers
+      PGPASSWORD: password
+      PGDATABASE: liga_sudoers
+      # a API e o token que o pipeline usa (etapa 5: o token sai DAQUI, nao do codigo)
+      LIGA_API_URL: http://api:8000
+      LIGA_API_TOKEN: liga-sudoers-2026
+      PYTHONPATH: /app
+    ports:
+      - "127.0.0.1:${PORTA_APP:-8902}:8888"
+    volumes:
+      - ./:/app
+    working_dir: /app
+    depends_on:
+      postgres:
+        condition: service_healthy
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:8888/api >/dev/null"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+    networks: [liga_net]
+
+networks:
+  liga_net:
+    name: jornada_dados_python_net
+
+volumes:
+  pgdata:

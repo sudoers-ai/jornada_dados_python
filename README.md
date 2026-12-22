@@ -96,7 +96,11 @@ Pronto. Comece pela primeira pasta da trilha.
 
 ## ▶️ Começando em 5 minutos
 
+Digite uma linha de cada vez:
+
 ```bash
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_dados_python.git
 cd jornada_dados_python
 make verificar   # confere Docker, portas e memória
@@ -105,6 +109,8 @@ make subir       # sobe o banco, a API da Liga e o Python, e gera os dados
 make status      # onde eu parei?
 make conferir e=0  # o ambiente está pronto?
 ```
+
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
 
 O `make instalar` baixa as imagens da família da Jornada na primeira vez (alguns minutos;
 depois ficam guardadas no seu computador). O `make subir` liga tudo e **gera os dados da Liga**. No fim, ele mostra o endereço do JupyterLab (por padrão http://localhost:9302), onde você
@@ -202,3 +208,5 @@ Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playl
 * **Deu errado:** [docs/faq.md](./docs/faq.md).
 * **Checklist:** [docs/checklist.md](./docs/checklist.md).
 * **Juntar tudo para o instrutor:** `make diagnostico`.
+
+Já baixou em outra pasta? Mova a pasta do curso para `~/jornada` e recarregue a página.

@@ -75,14 +75,17 @@ make --version
 
 ## Passo 4 — Baixar o repositório
 
-No terminal do Ubuntu (não na pasta do Windows: use a pasta do próprio Linux, `~`):
+No terminal do Ubuntu (não na pasta do Windows: use a pasta do próprio Linux, `~/jornada`), uma linha de cada vez:
 
 ```bash
-cd ~
+mkdir -p ~/jornada
+cd ~/jornada
 git clone https://github.com/sudoers-ai/jornada_dados_python.git
 cd jornada_dados_python
 make verificar
 ```
+
+É a mesma pasta do botão **Instalar**, então a Jornada reconhece a cópia. Se ela já estiver aberta, recarregue a página.
 
 Deu tudo ✅? Volte ao [README principal](../README.md) e rode `make subir`. O JupyterLab você abre
 no navegador do **próprio Windows**, no endereço que o `make subir` mostrar.

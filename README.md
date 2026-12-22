@@ -1,6 +1,7 @@
 # 🐍 Liga Sudoers — Python para Engenharia de Dados
 
-<!-- JORNADA_NOME: pendente -->
+> 🗺️ **Na Jornada, este curso é «O carregamento que recomeça do zero».** Você escreve o pipeline de dados que não quebra: lê o formato defeituoso, trata a falha e roda de novo sem estragar nada.
+> Veja onde ele fica no [Mapa da Jornada](https://sudoers-ai.github.io/#/mapa/jornada_dados_python) e [como a Jornada funciona](https://sudoers-ai.github.io/#/como).
 
 > Parte da **Jornada de Dados**. Um script herdado carrega os pedidos da Liga. Quando falha no
 > meio, alguém apaga tudo e roda de novo. Nesta disciplina você transforma esse script num

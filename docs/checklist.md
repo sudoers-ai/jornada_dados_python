@@ -15,7 +15,7 @@ Uma lista rápida para não esquecer nada.
 * [ ] Li o roteiro em `trilha/NN_.../README.md`
 * [ ] Completei o `# ✍️ Sua vez` no arquivo de `pipeline/` (ou `tests_aluno/`)
 * [ ] `make conferir e=N` termina com **✅ Etapa N conferida**
-* [ ] Se travei: usei `make dica`? não — isso é dos chamados; na trilha, `make gabarito e=N`
+* [ ] 🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Se deu errado» da etapa, rode `make conferir e=N` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
 
 ## Nos chamados
 

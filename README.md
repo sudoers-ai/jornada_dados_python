@@ -209,4 +209,4 @@ Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playl
 * **Checklist:** [docs/checklist.md](./docs/checklist.md).
 * **Juntar tudo para o instrutor:** `make diagnostico`.
 
-Já baixou em outra pasta e ainda não clicou em **Instalar**? Mova a pasta do curso para `~/jornada` e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.
+Já baixou em outra pasta e ainda não clicou em **Instalar**? No terminal, crie a pasta com `mkdir -p ~/jornada`, mova o curso com `mv ~/jornada_dados_python ~/jornada/` (se você baixou em outro lugar, troque `~/jornada_dados_python` por ele) e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.

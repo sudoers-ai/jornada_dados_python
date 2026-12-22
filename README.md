@@ -209,4 +209,4 @@ Aulas do [*Curso Python para Engenheiro de Dados*](https://www.youtube.com/playl
 * **Checklist:** [docs/checklist.md](./docs/checklist.md).
 * **Juntar tudo para o instrutor:** `make diagnostico`.
 
-Já baixou em outra pasta? Mova a pasta do curso para `~/jornada` e recarregue a página.
+Já baixou em outra pasta e ainda não clicou em **Instalar**? Mova a pasta do curso para `~/jornada` e recarregue a página. Se já clicou, peça ajuda na Recepção da Liga antes de mover.

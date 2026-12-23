@@ -6,7 +6,7 @@ Cada etapa:  (numero, nome, pasta do roteiro, arquivo que o aluno edita, conta?)
 
 As que CONTAM entram no placar da nota (o passo a passo, que vale ate 5) e no
 catalogo do app. As EXTRA (1 e 2) sao a base guiada para quem entra sem Python:
-tem conferencia e gabarito, mas nao entram na nota.
+tem conferencia, mas nao entram na nota.
 """
 
 ETAPAS = [

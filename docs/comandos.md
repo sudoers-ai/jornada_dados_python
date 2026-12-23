@@ -14,7 +14,6 @@ Todo `make` é um atalho para comandos `docker`. Você só precisa do `make`.
 | `make conferir e=N` | confere a etapa `N` (de 0 a 9), item por item |
 | `make conferir` | confere todas as etapas de uma vez |
 | `make progresso` | o placar da trilha |
-| `make gabarito e=N` | aplica a resposta pronta da etapa `N` |
 | `make refazer e=N` | devolve o arquivo da etapa `N` ao ponto de partida |
 | `make rodar f=ARQ` | roda um arquivo `.py` no container |
 | `make pipeline` | roda o pipeline completo da etapa 9 |

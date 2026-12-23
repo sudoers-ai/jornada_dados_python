@@ -7,7 +7,7 @@
 O que e conferido:
   1. todo link relativo citado nos .md existe;
   2. todo `make <alvo>` citado existe no Makefile;
-  3. todo `e=N` citado em make conferir/gabarito/refazer e uma etapa (0 a 9),
+  3. todo `e=N` citado em make conferir/refazer e uma etapa (0 a 9),
      e todo `c=<chamado>` e um chamado que existe;
   4. cada etapa da trilha (trilha/NN_*/README.md) cita o seu `make conferir e=N`
      e tem uma secao "Sua vez".
@@ -89,6 +89,42 @@ for pasta in sorted(os.listdir(os.path.join(RAIZ, "trilha"))):
         erros.append("%s: nao cita 'make conferir e=%s'" % (readme, numero))
     if "Sua vez" not in texto:
         erros.append("%s: nao tem a secao 'Sua vez'" % readme)
+
+# a resposta da trilha nao fica no repositorio publico: nem alvo make, nem
+# arquivo, nem a oferta dela nos textos
+_ALVO = "gabarito"
+if re.search(r"^%s[\w-]*:" % _ALVO, open(os.path.join(RAIZ, "Makefile"), encoding="utf-8").read(), re.M):
+    erros.append("Makefile: o alvo %s* nao volta ao repositorio publico" % _ALVO)
+for _pasta, _subs, _nomes in os.walk(RAIZ):
+    _subs[:] = [s for s in _subs if s not in (".git", "__pycache__", "saida", "trabalho",
+                                              "chamados", "dados", "carga", "tests")]
+    for _n in _nomes:
+        _rel = os.path.relpath(os.path.join(_pasta, _n), RAIZ).replace(os.sep, "/")
+        if _rel.startswith(_ALVO + "/") or _n.startswith(_ALVO):
+            erros.append("%s: a resposta da trilha nao fica no repositorio publico" % _rel)
+        elif _n.endswith((".md", ".py", ".sh", ".txt", ".ipynb")):
+            with open(os.path.join(_pasta, _n), encoding="utf-8", errors="ignore") as _fh:
+                if "make " + _ALVO in _fh.read():
+                    erros.append("%s: oferece make %s" % (_rel, _ALVO))
+
+# a secao de ajuda que o «Travou?» manda ler tem de existir no curso
+_titulos, _citadas = set(), []
+for _pasta, _subs, _nomes in os.walk(RAIZ):
+    _subs[:] = [s for s in _subs if s not in (".git", "__pycache__", "saida", "trabalho",
+                                              "chamados", "dados", "tests")]
+    for _n in _nomes:
+        if not _n.endswith((".md", ".py")):
+            continue
+        with open(os.path.join(_pasta, _n), encoding="utf-8", errors="ignore") as _fh:
+            _txt = _fh.read()
+        if _n.endswith(".md"):
+            _titulos |= {re.sub(r"^#{1,6}\s+\W*", "", l).strip()
+                         for l in _txt.splitlines() if re.match(r"#{1,6}\s", l)}
+        _citadas += [(os.path.relpath(os.path.join(_pasta, _n), RAIZ), c)
+                     for c in re.findall(r"Leia o «([^»]+)» d[oa] ", _txt)]
+for _arq, _nome in _citadas:
+    if _nome not in _titulos:
+        erros.append("%s: manda ler «%s», que nao e titulo de secao do curso" % (_arq, _nome))
 
 print("links: %d   comandos make: %d   etapas da trilha: %d" % (n_links, n_make, n_etapas))
 if erros:

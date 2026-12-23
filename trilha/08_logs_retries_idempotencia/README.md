@@ -38,8 +38,11 @@ Conferindo a etapa 8 - Logs, retries e idempotência (trilha/08_logs_retries_ide
 
 A conferência olha o **estado**: ela importa o seu código, roda as suas funções e compara com
 os números de referência (fixos, porque os dados têm semente fixa). Saiu `❌`? A linha dele diz o
-que está diferente. Travou? `make gabarito e=8` aplica a resposta pronta; `make refazer e=8`
-devolve o arquivo ao ponto de partida.
+que está diferente.
+
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Deu errado?» do curso, rode `make conferir e=8` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
+
+`make refazer e=8` devolve o arquivo ao ponto de partida.
 
 ## ✔️ Antes de seguir
 

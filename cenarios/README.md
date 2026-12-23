@@ -20,7 +20,7 @@ As tabelas dos chamados ficam no schema `chamados` do banco.
 
 ## As regras
 
-* **Nenhum atalho resolve.** O `make gabarito` e o `make carregar` não fecham chamado: o defeito
+* **Nenhum atalho resolve.** O `make carregar` não fecha chamado: o defeito
   está no script do colega, que o aluno edita em `chamados/<c>.py`.
 * **Só vale com o chamado aberto:** o `conferir` recusa quando o chamado não foi aberto.
 * **A conferência refaz a conta** lendo os dados gerados (semente fixa): confere números exatos.

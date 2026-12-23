@@ -41,8 +41,11 @@ Conferindo a etapa 9 - O pipeline entregue (trilha/09_o_pipeline_entregue/README
 
 A conferência olha o **estado**: ela importa o seu código, roda as suas funções e compara com
 os números de referência (fixos, porque os dados têm semente fixa). Saiu `❌`? A linha dele diz o
-que está diferente. Travou? `make gabarito e=9` aplica a resposta pronta; `make refazer e=9`
-devolve o arquivo ao ponto de partida.
+que está diferente.
+
+🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Deu errado?» do curso, rode `make conferir e=9` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
+
+`make refazer e=9` devolve o arquivo ao ponto de partida.
 
 ## ✔️ Antes de seguir
 

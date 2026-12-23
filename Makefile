@@ -34,7 +34,7 @@ LIGA_CMD_MOMENTO    = sed -n 's/.*"momento"[^"]*"\([^"]*\)".*/\1/p' dados/MOMENT
 include liga.mk
 
 .PHONY: guarda-apagar ajuda verificar subir carregar status derruba limpar logs consertar diagnostico \
-        enderecos psql conferir progresso gabarito refazer rodar pipeline \
+        enderecos psql conferir progresso refazer rodar pipeline \
         testar-trilha testar-docs testar-sem-solucao testar-com-solucao \
         cenario dica cenarios testar-cenarios
 
@@ -116,17 +116,12 @@ progresso:   ## o seu placar na trilha
 	@bash scripts/esperar.sh
 	@$(PY) -m liga.progresso
 
-gabarito:    ## aplica a RESPOSTA de uma etapa (make gabarito e=4)
-	@test -n "$(e)" || (echo "uso: make gabarito e=<numero da etapa>" && exit 1)
-	@bash scripts/esperar.sh
-	@$(PY) -m liga.gabarito $(e)
-
 refazer:     ## devolve o seu arquivo de uma etapa ao ponto de partida (make refazer e=4)
 	@test -n "$(e)" || (echo "uso: make refazer e=<numero da etapa>" && exit 1)
-	@$(PY) -m liga.gabarito --refazer $(e)
+	@$(PY) -m liga.refazer $(e)
 
 # -------------------------------------------------------------- manutencao
-testar-trilha: ## (manutencao) aplica o gabarito de todas as etapas, em ordem, e confere
+testar-trilha: ## (manutencao) confere todas as etapas, em ordem (so via testar-com-solucao)
 	@bash scripts/esperar.sh
 	@$(PY) tests/testar_trilha.py $(args)
 
@@ -152,7 +147,7 @@ testar-sem-solucao: guarda-apagar subir ## (prova publica) etapas e chamados rep
 testar-com-solucao: subir ## (prova privada) aplica SOLUCOES=<pasta>: solucoes aprovam, erradas reprovam
 	@test -n "$(SOLUCOES)" || { echo "uso: make testar-com-solucao SOLUCOES=<pasta>"; exit 1; }
 	@test -d "$(SOLUCOES)" || { echo "A pasta de soluções não existe: $(SOLUCOES)"; exit 1; }
-	@$(MAKE) --no-print-directory testar-trilha
+	@bash scripts/trilha_privada.sh "$(SOLUCOES)" $(MAKE) --no-print-directory testar-trilha
 	@$(MAKE) --no-print-directory testar-cenarios s=$(SOLUCOES)
 	@$(MAKE) --no-print-directory testar-docs
 

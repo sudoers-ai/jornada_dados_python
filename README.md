@@ -39,8 +39,8 @@ nada.
 ┌─────────────────┐     ┌───────────────────────────┐     ┌──────────────────────┐
 │ código Python   │     │ make conferir e=N         │     │ make status          │
 │ em pipeline/    │ ──► │                           │ ──► │  onde parei?         │
-│ (uma etapa      │     │ ✅ bate com a referência  │     │ make gabarito e=N    │
-│  por vez)       │     │ ❌ diz o número que falta │     │  travei              │
+│ (uma etapa      │     │ ✅ bate com a referência  │     │                      │
+│  por vez)       │     │ ❌ diz o número que falta │     │                      │
 └─────────────────┘     └───────────────────────────┘     └──────────────────────┘
 ```
 
@@ -51,8 +51,9 @@ nada.
    é o mesmo em qualquer máquina.
 3. **Dois comandos dizem onde você está.** `make status` mostra o placar; `make conferir e=N`
    confere a etapa `N`, item por item.
-4. **Travou?** Toda etapa tem gabarito: `make gabarito e=N` aplica a resposta; `make refazer e=N`
-   devolve o arquivo ao ponto de partida.
+4. 🧭 **Travou?** Não há gabarito para baixar: os tokens de conhecimento vêm do que você mesmo resolve. Leia o «Deu errado?» do curso, rode `make conferir e=N` para ver o que falta e peça ajuda na **Recepção** da Liga (o grupo em que você entra pelo link que o Cogno te envia no privado ao entrar na Liga): cole essa saída e marque o Oráculo. Os colegas ajudam, e o Cogno responde com uma dica enigmática, nunca com a resposta pronta.
+
+   `make refazer e=N` devolve o arquivo ao ponto de partida.
 
 ---
 

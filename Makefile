@@ -128,6 +128,7 @@ testar-trilha: ## (manutencao) confere todas as etapas, em ordem (so via testar-
 testar-docs: ## (manutencao) confere links, comandos e a familia de imagens
 	@python3 tests/conferir_docs.py
 	@python3 checar_familia.py .
+	@python3 tests/test_recusa.py
 	@$(MAKE) --no-print-directory conferir-videos
 
 # Guarda: a prova publica apaga e refaz o seu trabalho (chamados/) para testar do zero.
